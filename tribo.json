@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "uuid": "70e82725-69b3-451a-baae-042081f708f8",
+  "id": "tribo-os--70e8272569b3451abaae042081f708f8",
+  "nome": "Uirapuru",
+  "versao": "0.1.0",
+  "categoria": "Multimídia",
+  "descricao": "reprodutor de música do Tribo OS. Prévia experimental com recursos de demonstração.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "audio.player"
+  ],
+  "dependencias": [],
+  "permissoes": [],
+  "tipo": "web"
+}
